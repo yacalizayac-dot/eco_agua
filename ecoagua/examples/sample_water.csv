@@ -1,0 +1,12 @@
+punto,fuente,tipo_fuente,ubicacion,latitud,longitud,fecha_hora,ph,temperatura,turbidez,oxigeno_disuelto,conductividad,solidos_disueltos
+,Río Chili,Río,Puente Grau - Arequipa,-16.3900,-71.5350,2026-03-10 09:00,7.8,16.5,12.0,7.1,420,270
+,Río Chili,Río,Puente Grau - Arequipa,-16.3900,-71.5350,2026-06-12 09:30,8.0,14.2,8.5,7.4,390,250
+,Río Chili,Río,Puente Grau - Arequipa,-16.3900,-71.5350,2026-09-15 09:15,7.9,17.1,15.0,6.8,455,290
+,Río Chili,Río,Uchumayo,-16.4300,-71.6700,2026-03-10 11:00,8.3,19.0,45.0,5.2,1150,740
+,Río Chili,Río,Uchumayo,-16.4300,-71.6700,2026-06-12 11:20,8.6,17.5,38.0,4.6,1320,850
+,Río Chili,Río,Uchumayo,-16.4300,-71.6700,2026-09-15 11:10,8.4,20.2,60.0,4.1,1400,900
+,Laguna Salinas,Laguna,Reserva Salinas y Aguada Blanca,-16.3300,-71.1500,2026-03-11 10:00,9.1,12.0,5.0,6.0,5200,3300
+,Laguna Salinas,Laguna,Reserva Salinas y Aguada Blanca,-16.3300,-71.1500,2026-09-16 10:00,9.3,11.0,4.0,5.8,5800,3700
+,Canal de riego Majes,Canal,Canal Majes - Tramo medio,-16.3600,-72.1900,2026-03-12 08:30,7.5,18.0,22.0,6.5,780,500
+,Canal de riego Majes,Canal,Canal Majes - Tramo medio,-16.3600,-72.1900,2026-06-13 08:45,7.7,16.0,30.0,6.9,820,525
+,Canal de riego Majes,Canal,Canal Majes - Tramo medio,-16.3600,-72.1900,2026-09-17 08:30,8.7,19.5,95.0,3.8,2650,1700

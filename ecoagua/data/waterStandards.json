@@ -1,0 +1,102 @@
+{
+  "meta": {
+    "version": "1.0",
+    "alert_margin_default": 0.10,
+    "note_alert_margin": "El margen de alerta (10 % por defecto) es un criterio de diseño del software, NO un valor normativo. Es configurable en la interfaz.",
+    "disclaimer": "Valores transcritos de los ECA para Agua (D.S. N° 004-2017-MINAM) y de la guía OMS. Verifique siempre contra el Anexo oficial vigente. Donde no se pudo confirmar un valor, no se incluye y el sistema indica 'sin valor de referencia'."
+  },
+  "parameters": {
+    "ph": {"label": "pH", "unit": "unidades de pH"},
+    "temperature": {"label": "Temperatura del agua", "unit": "°C"},
+    "turbidity": {"label": "Turbidez", "unit": "NTU"},
+    "dissolved_oxygen": {"label": "Oxígeno disuelto", "unit": "mg/L"},
+    "conductivity": {"label": "Conductividad eléctrica", "unit": "µS/cm"},
+    "tds": {"label": "Sólidos disueltos totales", "unit": "mg/L"}
+  },
+  "uses": {
+    "A1": {
+      "label": "ECA Cat. 1-A1 · Agua potabilizable con desinfección (poblacional)",
+      "source": "D.S. N° 004-2017-MINAM, Categoría 1-A1 (valores coincidentes con la tabla del D.S. N° 015-2015-MINAM)",
+      "limits": {
+        "ph": {"min": 6.5, "max": 8.5},
+        "temperature": {"note": "El ECA establece variación Δ3 °C respecto a la línea base; no hay valor absoluto."},
+        "turbidity": {"max": 5},
+        "dissolved_oxygen": {"min": 6},
+        "conductivity": {"max": 1500},
+        "tds": {"max": 1000}
+      }
+    },
+    "A2": {
+      "label": "ECA Cat. 1-A2 · Agua potabilizable con tratamiento convencional (poblacional)",
+      "source": "D.S. N° 004-2017-MINAM, Categoría 1-A2",
+      "limits": {
+        "ph": {"min": 5.5, "max": 9.0},
+        "temperature": {"note": "El ECA establece variación Δ3 °C respecto a la línea base; no hay valor absoluto."},
+        "turbidity": {"max": 100},
+        "dissolved_oxygen": {"min": 5},
+        "conductivity": {"max": 1600},
+        "tds": {"max": 1000}
+      }
+    },
+    "A3": {
+      "label": "ECA Cat. 1-A3 · Agua potabilizable con tratamiento avanzado (poblacional)",
+      "source": "D.S. N° 004-2017-MINAM, Categoría 1-A3 (parcial: verificar en el Anexo)",
+      "limits": {
+        "ph": {"min": 5.5, "max": 9.0},
+        "temperature": {"note": "Sin valor absoluto aplicable."},
+        "turbidity": {"note": "Sin valor confirmado en esta base de datos. Verificar en el Anexo oficial."},
+        "dissolved_oxygen": {"min": 4},
+        "conductivity": {"note": "Sin valor confirmado en esta base de datos. Verificar en el Anexo oficial."},
+        "tds": {"max": 1500}
+      }
+    },
+    "D1": {
+      "label": "ECA Cat. 3-D1 · Riego de vegetales",
+      "source": "D.S. N° 004-2017-MINAM, Categoría 3, subcategoría D1",
+      "limits": {
+        "ph": {"min": 6.5, "max": 8.5},
+        "temperature": {"note": "El ECA establece variación Δ3 °C respecto a la línea base; no hay valor absoluto."},
+        "turbidity": {"note": "No aplica: el ECA Cat. 3 no establece valor para turbidez."},
+        "dissolved_oxygen": {"min": 4},
+        "conductivity": {"max": 2500},
+        "tds": {"note": "No aplica: el ECA Cat. 3 no establece valor para sólidos disueltos totales."}
+      }
+    },
+    "D2": {
+      "label": "ECA Cat. 3-D2 · Bebida de animales",
+      "source": "D.S. N° 004-2017-MINAM, Categoría 3, subcategoría D2",
+      "limits": {
+        "ph": {"min": 6.5, "max": 8.4},
+        "temperature": {"note": "El ECA establece variación Δ3 °C respecto a la línea base; no hay valor absoluto."},
+        "turbidity": {"note": "No aplica: el ECA Cat. 3 no establece valor para turbidez."},
+        "dissolved_oxygen": {"min": 5, "strict": true},
+        "conductivity": {"max": 5000},
+        "tds": {"note": "No aplica: el ECA Cat. 3 no establece valor para sólidos disueltos totales."}
+      }
+    },
+    "E2": {
+      "label": "ECA Cat. 4-E2 · Conservación del ambiente acuático: ríos de costa y sierra",
+      "source": "D.S. N° 004-2017-MINAM, Categoría 4, subcategoría E2 (parcial: verificar en el Anexo)",
+      "limits": {
+        "ph": {"min": 6.5, "max": 9.0},
+        "temperature": {"note": "El ECA establece variación Δ3 °C respecto a la línea base; no hay valor absoluto."},
+        "turbidity": {"note": "Sin valor confirmado en esta base de datos. Verificar en el Anexo oficial."},
+        "dissolved_oxygen": {"note": "Sin valor confirmado en esta base de datos. Verificar en el Anexo oficial."},
+        "conductivity": {"max": 1000},
+        "tds": {"note": "Sin valor confirmado en esta base de datos. Verificar en el Anexo oficial."}
+      }
+    },
+    "OMS": {
+      "label": "Guía OMS · Agua de consumo (solo criterio organoléptico de SDT)",
+      "source": "WHO, Guidelines for Drinking-water Quality, 4th ed. incorporating the 1st and 2nd addenda (2022)",
+      "limits": {
+        "ph": {"note": "La OMS no establece valor guía basado en salud para pH."},
+        "temperature": {"note": "La OMS no establece valor guía."},
+        "turbidity": {"note": "No cargado en esta base de datos. Consultar la guía OMS."},
+        "dissolved_oxygen": {"note": "La OMS no establece valor guía."},
+        "conductivity": {"note": "La OMS no establece valor guía."},
+        "tds": {"max": 600, "note": "Referencia de aceptabilidad (sabor), no basada en salud."}
+      }
+    }
+  }
+}
